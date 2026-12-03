@@ -40,7 +40,9 @@ jobs:
 
   test-react:
     name: React Browser Tests
-    runs-on: ubuntu-latest
+    # Playwright 1.5x can't install chromium's system deps on ubuntu-26.04, which
+    # `ubuntu-latest` now resolves to. Move back to `ubuntu-latest` with a newer Playwright.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
