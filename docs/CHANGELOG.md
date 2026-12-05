@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.52
+
+### Patch Changes
+
+- Updated dependencies [41b573f]
+  - signalium@4.2.0
+
 ## 0.0.51
 
 ### Patch Changes
